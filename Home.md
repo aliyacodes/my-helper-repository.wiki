@@ -1,1 +1,6 @@
-Welcome to the my-**helper**-repository wiki!
+Welcome to the my-**helper**-### repository wiki!
+
+
+# This heading will work
+
+#This heading shouldn't work
